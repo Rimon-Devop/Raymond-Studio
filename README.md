@@ -11,7 +11,7 @@ Extract the ZIP. Open `index.html` in a browser, or from the extracted directory
 1. Create a repository named `raymond-studio` under your GitHub account (if available).
 2. Extract the ZIP and upload the contents at the repository root, so `index.html`, `assets/`, `work/`, `bn/` and `.nojekyll` are at the top level.
 3. In repository Settings > Pages, select Deploy from a branch, choose `main` and `/ (root)`, then save.
-4. Open the URL shown by GitHub Pages after the deployment completes. For the proposed repository name, the expected URL is `https://rimon-devop.github.io/raymond-studio/` (not yet deployed).
+4. Open the URL shown by GitHub Pages after the deployment completes. The site is live at `https://rimon-devop.github.io/Raymond-Studio/`.
 
 Use GitHub Pages for portfolio review subject to its usage terms; Cloudflare Pages is the preferred production host for a site primarily intended for commercial activity.
 
